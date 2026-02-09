@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SportsStoreLogin", "SportsStoreLogin.csproj", "{175F4EEC-0415-4808-8C27-97D5584BED81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{175F4EEC-0415-4808-8C27-97D5584BED81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{175F4EEC-0415-4808-8C27-97D5584BED81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{175F4EEC-0415-4808-8C27-97D5584BED81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{175F4EEC-0415-4808-8C27-97D5584BED81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4127A287-DD7C-428B-94B8-5572069A2D76}
+	EndGlobalSection
+EndGlobal
